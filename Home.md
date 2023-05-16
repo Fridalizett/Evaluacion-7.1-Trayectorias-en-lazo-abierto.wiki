@@ -22,7 +22,7 @@ Para tener hacer un giro con el robot, se modifica la velocidad angular, de acue
 
 **1. ¿Qué papel desempeña el vector del tiempo en la generación de la trayectoria?**
 
-El vector de tiempo juega un papel muy importante, ya que este es el encargado de definir el tiempo de simulación 
+El vector de tiempo juega un papel muy importante, ya que este es el encargado de definir el tiempo de simulación de la trayectoria. Para cada tramo de ésta, es necesario definir una velocidad lineal y una angular, las cuales se ejecutarán por determinado tiempo, lo cual determina cual sería la posición del robot al terminar dicho tramo, considerando lo anterior, al unir todos los tramos con sus respectivos tiempos, el tiempo total debe coincidir con el tiempo de simulación total.
 
 **1. ¿Cuáles fueron los parámetros que se ajustaron para obtener las dimensiones de las trayectorias deseadas?**
 
