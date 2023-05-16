@@ -1,3 +1,8 @@
+Frida Lizett Zavala Pérez
+
+A01275226
+
+
 # Evaluación 7.1 (Trayectorias en lazo abierto)
 
 ### Implementar el código requerido para generar las siguientes trayectorias a partir del tiempo y de las velocidades angulares y lineales en un plano 2D, según corresponda. La altura de cada letra debe ser de 3m., el ancho puede ser ajustable a criterio propio y la separación entre cada letra debe ser de 0.5m.
