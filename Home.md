@@ -18,11 +18,11 @@ Para generar curvas se tienen que modificar ambas velocidades de referencia, tan
 
 **1. ¿Cuál fue el o los parámetros que se modifican para obtener un giro? ¿Porqué?**
 
-Para tener hacer un giro con el robot, se modifica la velocidad angular, de acuerdo a la dirección que se quiera, mientras que la velocidad lineal se mantiene en 0, ésto para que el giro se realice en el mismo lugar y unicamente se cambie la dirección del robot manteniendo la posición de su centro. 
+Para tener hacer un giro con el robot, se modifica la velocidad angular, de acuerdo a la dirección que se quiera, mientras que la velocidad lineal se mantiene en 0, esto para que el giro se realice en el mismo lugar y unicamente se cambie la dirección del robot manteniendo la posición de su centro. 
 
 **1. ¿Qué papel desempeña el vector del tiempo en la generación de la trayectoria?**
 
-El vector de tiempo juega un papel muy importante, ya que es el encargado de definir el tiempo de simulación
+El vector de tiempo juega un papel muy importante, ya que este es el encargado de definir el tiempo de simulación 
 
 **1. ¿Cuáles fueron los parámetros que se ajustaron para obtener las dimensiones de las trayectorias deseadas?**
 
