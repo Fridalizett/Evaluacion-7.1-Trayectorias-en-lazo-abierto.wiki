@@ -34,3 +34,5 @@ El vector de tiempo juega un papel muy importante, ya que este es el encargado d
 Para empezar, identificamos que estamos trabajando en m/s. Ahora a partir del tiempo de muestreo se definirá la escala en la que se trabajará, por ejemplo, en este caso se trabajó con un tiempo de muestreo de 0.1 (s), por lo que 10 muestras son equivalentes a 1 metro.  
 Sabiendo esto, se ajusta el tiempo de muestreo deseado en cada tramo de la trayectoria. 
 
+
+Para generar la trayectoria y escribir **L I Z E** se realizaron los siguientes pasos:
