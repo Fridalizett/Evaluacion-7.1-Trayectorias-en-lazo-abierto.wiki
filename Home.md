@@ -8,12 +8,17 @@
 
 **1. ¿Cuál fué el o los parámetros que se modifican para obtener una trayectoria recta? ¿Porqué?**
 
-Para mover una trayectoria recta el parámetro que se modifica es la velocidad líneal de referencia, ya que es la genera el movimiento de avance del robot, para generar las líneas rectas se mantiene la velocidad lineal en 1 y la velocidad angular en 0. 
+Para generar una trayectoria recta el parámetro que se modifica es la velocidad líneal de referencia, ya que es la genera el movimiento de avance del robot, para generar las líneas rectas se mantiene la velocidad lineal en 1 y la velocidad angular en 0. 
+
 
 **1. ¿Cuál fué el o los parámetros que se modifican para obtener una trayectoria curva? ¿Porqué?**
 
+Para generar curvas se tienen que modificar ambas velocidades de referencia, tanto la lineal como la angular, ya que la velocidad angular hace los giros del robot, que en conjunto con la velocidad lineal que provoca el avance, se forman las curvas. Se considera el ángulo que se requiera, así como el tiempo del trazo. 
+
 
 **1. ¿Cuál fué el o los parámetros que se modifican para obtener un giro? ¿Porqué?**
+
+Para tener hacer un giro con el robot, se modifica la velocidad angular, de acuerdo a la dirección que se quiera, mientras que la velocidad lineal se mantiene en 0, ésto para que el giro se realice en el mismo lugar y unicamente se cambie la dirección del robot manteniendo la podición de su centro. 
 
 **1. ¿Qué papel desempeña el vector del tiempo en la generación de la trayectoria?**
 
