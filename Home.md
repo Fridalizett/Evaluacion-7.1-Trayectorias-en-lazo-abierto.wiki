@@ -35,4 +35,4 @@ Para empezar, identificamos que estamos trabajando en m/s. Ahora a partir del ti
 Sabiendo esto, se ajusta el tiempo de muestreo deseado en cada tramo de la trayectoria. 
 
 
-### Para generar la trayectoria y escribir **L I Z E** se realizaron los siguientes pasos:
+
