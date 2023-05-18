@@ -6,4 +6,8 @@ Implementar el código requerido para generar la planeación de trayectorias emp
 
 ![image](https://github.com/Fridalizett/Evaluacion-7.1-Trayectorias-en-lazo-abierto/assets/100945720/1f5d422e-4aa2-4acb-beb1-ee58cfb07db9)
 
+
+![image](https://github.com/Fridalizett/Evaluacion-7.1-Trayectorias-en-lazo-abierto/assets/100945720/01a9fb3f-b2b2-49be-9183-07641f793e66)
+
+
 Para generar esta trayectoria decidí usar la técnica de PurePursuit (way-points), ya que es más eficiente y rápida al momento de la implementación, ya que al definir los way-points se asegura queel robot llegará justo a esa posición. 
