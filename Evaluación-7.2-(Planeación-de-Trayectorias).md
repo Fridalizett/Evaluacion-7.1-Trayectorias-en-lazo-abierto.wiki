@@ -5,3 +5,5 @@ Planear la trayectoria que debe seguir el algoritmo empleando el mapa de puntos 
 Implementar el código requerido para generar la planeación de trayectorias empleado la técnica que consideres más eficiente para esta aplicación (Control en lazo abierto, control de posición, control de trayectorias ó PurePursuit (way-points)). Considerando el ajuste de los parámetros cinemáticos del robot móvil como: Velocidad angular (w), velocidad lineal (v), ancho de la muestra (ts), tiempo de simulación (t), ganancias, etc.
 
 ![image](https://github.com/Fridalizett/Evaluacion-7.1-Trayectorias-en-lazo-abierto/assets/100945720/1f5d422e-4aa2-4acb-beb1-ee58cfb07db9)
+
+Para generar esta trayectoria decidí usar la técnica de PurePursuit (way-points), ya que es más eficiente y rápida al momento de la implementación, ya que al definir los way-points se asegura queel robot llegará justo a esa posición. 
